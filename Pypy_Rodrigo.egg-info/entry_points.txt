@@ -1,0 +1,2 @@
+[console_scripts]
+pypi_Rodrigo = pypi_Rodrigo.hola_mundo:main

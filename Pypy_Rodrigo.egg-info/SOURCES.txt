@@ -1,0 +1,11 @@
+MANIFEST.in
+README.md
+setup.py
+pypi_Rodrigo/__init__.py
+pypi_Rodrigo/hola_mundo.py
+pypy_Rodrigo.egg-info/PKG-INFO
+pypy_Rodrigo.egg-info/SOURCES.txt
+pypy_Rodrigo.egg-info/dependency_links.txt
+pypy_Rodrigo.egg-info/entry_points.txt
+pypy_Rodrigo.egg-info/requires.txt
+pypy_Rodrigo.egg-info/top_level.txt
